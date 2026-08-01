@@ -35,7 +35,14 @@ export function Footer() {
               <MailIcon />
               {s.footer.contact}
             </a>
-            <span className="text-muted">{s.footer.license}</span>
+            <a
+              href={`${LINKS.repo}/blob/main/LICENSE`}
+              target="_blank"
+              rel="noreferrer"
+              className="text-muted transition-colors hover:text-neon"
+            >
+              {s.footer.license}
+            </a>
           </div>
         </div>
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-line pt-6 text-xs text-muted sm:flex-row">

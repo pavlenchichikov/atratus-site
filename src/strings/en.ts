@@ -183,7 +183,7 @@ export const en: Strings = {
     disclaimerTitle: "Disclaimer",
     disclaimer:
       "Atratus is a research and educational project. Its output is a set of model predictions, not financial advice and not a recommendation to buy or sell any security. Markets carry risk and you can lose money. The software is provided as is, without warranty of any kind.",
-    license: "Licensed under CC BY-NC 4.0 (non-commercial).",
+    license: "PolyForm Noncommercial License 1.0.0. Commercial use requires a separate license.",
     repo: "Source on GitHub",
     contact: "Contact",
     builtWith: "Built with React, Vite and Tailwind CSS.",
