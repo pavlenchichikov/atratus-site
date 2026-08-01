@@ -1,5 +1,6 @@
 export const LINKS = {
   repo: "https://github.com/pavlenchichikov/Atratus",
+  apk: "https://github.com/pavlenchichikov/Atratus/releases/latest/download/Atratus.apk",
   github: "https://github.com/pavlenchichikov",
   email: "sammolet@yahoo.com",
 };

@@ -30,6 +30,12 @@ export function Hero() {
               {s.hero.ctaPrimary}
             </a>
             <a
+              href={LINKS.apk}
+              className="inline-flex items-center gap-2 rounded-md border border-neon/60 px-5 py-2.5 font-medium text-neon transition-transform hover:-translate-y-0.5"
+            >
+              {s.hero.ctaApk}
+            </a>
+            <a
               href="#screenshots"
               className="inline-flex items-center gap-2 rounded-md border border-line px-5 py-2.5 font-medium text-ink-text transition-colors hover:border-neon/60 hover:text-neon"
             >

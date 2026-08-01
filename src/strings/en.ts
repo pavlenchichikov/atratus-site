@@ -24,6 +24,7 @@ export const en: Strings = {
     ],
     ctaPrimary: "View on GitHub",
     ctaSecondary: "See it in action",
+    ctaApk: "Download for Android",
     note: "Research and educational project. Not financial advice.",
   },
   metrics: {
@@ -61,6 +62,18 @@ export const en: Strings = {
       {
         title: "Instant dashboard",
         body: "A FastAPI web UI reads ready-made predictions from the database, so it starts immediately without loading any models: signal radar, per-asset detail, portfolio analytics, an interactive risk manager and a what-if backtester.",
+      },
+      {
+        title: "Prices, not just calls",
+        body: "A daily trade-level sheet turns each signal into numbers you can act on: an ATR entry zone around the last close, an emergency stop that trails the position once it is held, and a size derived from the distance to that stop and clipped by the risk limits. Execution stays manual, in your own broker.",
+      },
+      {
+        title: "In your pocket",
+        body: "A companion Android app reads the same gated snapshot: radar, per-asset charts, the value overlay, the accuracy leaderboard and the trade-level sheet, with an optional push when signals change. No models and no market data ship in the app; sign-in is a magic link behind a per-user allow-list.",
+      },
+      {
+        title: "News and event risk",
+        body: "Per-asset headlines with a sentiment read, flagged when a move is unusual for that asset and when the day's news disagrees with the direction, plus known-date event risk (earnings and macro) so a signal is never read without the calendar next to it.",
       },
       {
         title: "Value overlay",
