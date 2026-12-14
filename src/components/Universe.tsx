@@ -8,9 +8,9 @@ export function Universe() {
   return (
     <Section id="universe" className="py-16">
       <SectionHeading kicker={s.universe.kicker} title={s.universe.heading} sub={s.universe.sub} />
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {s.universe.classes.map((c, i) => (
-          <Reveal key={c.name} delay={(i % 3) * 80} className="h-full">
+          <Reveal key={c.name} delay={(i % 4) * 80} className="h-full">
             <div className="panel h-full rounded-xl p-5 transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-neon/40">
               <div className="flex items-baseline justify-between gap-3">
                 <h3 className="font-semibold text-ink-text">{c.name}</h3>

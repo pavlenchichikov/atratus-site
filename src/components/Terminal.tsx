@@ -8,12 +8,12 @@ interface Row {
 }
 
 const ROWS: Row[] = [
-  { asset: "BTC", sig: "BUY", p: "p=0.62", extra: "STACK  taleb=0.3" },
-  { asset: "ETH", sig: "WAIT", p: "p=0.51", extra: "STACK" },
-  { asset: "NVDA", sig: "BUY", p: "p=0.66", extra: "STACK  taleb=0.4" },
-  { asset: "SBER", sig: "SELL", p: "p=0.38", extra: "STACK  taleb=1.2" },
-  { asset: "EURUSD", sig: "WAIT", p: "p=0.49", extra: "STACK" },
-  { asset: "GOLD", sig: "BUY", p: "p=0.58", extra: "STACK  taleb=0.2" },
+  { asset: "NVDA", sig: "BUY", p: "q=0.68", extra: "SESSION_V4  1H:EXECUTE  vol:CALM  taleb=0.31" },
+  { asset: "BTC", sig: "BUY", p: "q=0.65", extra: "SESSION_V4  1H:WAIT_PB  vol:NORM  taleb=0.44" },
+  { asset: "SBER", sig: "SELL", p: "q=0.34", extra: "SESSION_V4  1H:EXECUTE  vol:NORM  taleb=0.38" },
+  { asset: "GOLD", sig: "BUY", p: "q=0.63", extra: "SESSION_V4  1H:WAIT_PB  vol:CALM  taleb=0.22" },
+  { asset: "ASML", sig: "SELL", p: "q=0.36", extra: "SESSION_V4  1H:WAIT_PB  vol:NORM  taleb=0.49" },
+  { asset: "EURUSD", sig: "WAIT", p: "q=0.51", extra: "SESSION_V4  STAY_OUT   vol:CALM  taleb=0.19" },
 ];
 
 function sigColor(sig: Sig): string {
@@ -34,7 +34,7 @@ export function Terminal() {
       <div className="overflow-x-auto p-4 leading-6">
         <div className="whitespace-pre text-muted">$ python predict.py</div>
         <div className="whitespace-pre text-muted">
-          {"  REAL-TIME RADAR  |  2026-07-11 20:23"}
+          {"  ATRATUS RADAR  |  846 INSTRUMENTS  |  8 MARKETS"}
         </div>
         <div className="whitespace-pre text-muted">{" "}</div>
         {ROWS.map((r) => (

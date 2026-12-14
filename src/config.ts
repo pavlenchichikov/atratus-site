@@ -1,6 +1,8 @@
 export const LINKS = {
   repo: "https://github.com/pavlenchichikov/Atratus",
-  apk: "https://github.com/pavlenchichikov/Atratus/releases/latest/download/Atratus.apk",
+  windowsInstaller: "https://github.com/pavlenchichikov/Atratus/releases/latest/download/Atratus-Setup.exe",
+  macosInstaller: "https://github.com/pavlenchichikov/Atratus/releases/latest/download/Atratus-macOS.dmg",
+  releases: "https://github.com/pavlenchichikov/Atratus/releases/latest",
   github: "https://github.com/pavlenchichikov",
   email: "sammolet@yahoo.com",
 };

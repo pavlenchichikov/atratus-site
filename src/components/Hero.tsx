@@ -1,7 +1,7 @@
 import { useI18n } from "../i18n";
 import { LINKS, asset } from "../config";
 import { Section } from "./Section";
-import { GitHubIcon } from "./icons";
+import { GitHubIcon, WindowsIcon, AppleIcon } from "./icons";
 
 export function Hero() {
   const { s } = useI18n();
@@ -30,10 +30,18 @@ export function Hero() {
               {s.hero.ctaPrimary}
             </a>
             <a
-              href={LINKS.apk}
+              href={LINKS.windowsInstaller}
               className="inline-flex items-center gap-2 rounded-md border border-neon/60 px-5 py-2.5 font-medium text-neon transition-transform hover:-translate-y-0.5"
             >
-              {s.hero.ctaApk}
+              <WindowsIcon />
+              {s.hero.ctaWindows}
+            </a>
+            <a
+              href={LINKS.macosInstaller}
+              className="inline-flex items-center gap-2 rounded-md border border-neon/60 px-5 py-2.5 font-medium text-neon transition-transform hover:-translate-y-0.5"
+            >
+              <AppleIcon />
+              {s.hero.ctaMacos}
             </a>
             <a
               href="#screenshots"

@@ -52,7 +52,8 @@ export interface Strings {
     highlights: string[];
     ctaPrimary: string;
     ctaSecondary: string;
-    ctaApk: string;
+    ctaWindows: string;
+    ctaMacos: string;
     note: string;
   };
   metrics: {
